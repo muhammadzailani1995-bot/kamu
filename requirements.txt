@@ -1,0 +1,8 @@
+flask
+gunicorn
+requests
+python-dotenv
+pydantic
+python-dateutil
+sqlalchemy
+pymysql
